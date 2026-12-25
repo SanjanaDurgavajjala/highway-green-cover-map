@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Highway Green Cover Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    :root {
+      --bg: #f6f7f4; --panel: #ffffff; --text: #1d2a1f; --muted: #5d6b60; --line: #d9ded6;
+      --poor: #c0392b; --moderate: #e0a526; --good: #2e8b57;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #131a15; --panel: #1b241e; --text: #e8efe9; --muted: #9db0a1; --line: #2d3a30; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.45 system-ui, sans-serif; background: var(--bg); color: var(--text); }
+    .layout { display: grid; grid-template-columns: 340px 1fr; height: 100vh; }
+    aside { padding: 16px; overflow-y: auto; background: var(--panel); border-right: 1px solid var(--line); }
+    h1 { font-size: 18px; margin: 0 0 4px; }
+    .note { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+    label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 4px; }
+    select, input[type=range] { width: 100%; }
+    select { padding: 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th, td { padding: 5px 4px; text-align: left; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; }
+    h2 { font-size: 14px; margin: 20px 0 4px; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; margin-right: 12px; font-size: 13px; }
+    .legend i { width: 14px; height: 4px; border-radius: 2px; display: inline-block; }
+    #map { height: 100%; width: 100%; }
+    #status { font-size: 13px; color: var(--muted); margin-top: 8px; min-height: 1.4em; }
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; grid-template-rows: auto 60vh; height: auto; }
+      aside { border-right: 0; border-bottom: 1px solid var(--line); }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <h1>Highway Green Cover Map</h1>
+      <p class="note">Sample data only: the segments and index values are synthetic, not real measurements.</p>
+
+      <label for="year">Year</label>
+      <select id="year">
+        <option value="2025" selected>2025</option>
+        <option value="2020">2020</option>
+      </select>
+
+      <label for="highway">Highway</label>
+      <select id="highway"><option value="">All highways</option></select>
+
+      <label for="mingci">Show segments with index at least: <b id="mingci-value">0</b></label>
+      <input id="mingci" type="range" min="0" max="100" step="5" value="0">
+
+      <div class="legend" style="margin-top:14px">
+        <span><i style="background:var(--poor)"></i>Poor (&lt; 30)</span>
+        <span><i style="background:var(--moderate)"></i>Moderate (30-59)</span>
+        <span><i style="background:var(--good)"></i>Good (60+)</span>
+      </div>
+      <div id="status" role="status"></div>
+
+      <h2>Summary by highway</h2>
+      <table id="summary">
+        <thead><tr><th>Highway</th><th>Km</th><th>Mean</th><th>Poor %</th></tr></thead>
+        <tbody></tbody>
+      </table>
+
+      <h2>Nearby segments</h2>
+      <p class="note">Click the map to list segments within 25 km.</p>
+      <table id="nearby">
+        <thead><tr><th>Segment</th><th>Index</th><th>Km away</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </aside>
+    <div id="map" aria-label="Map of highway segments coloured by green cover index"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const COLORS = { poor: "#c0392b", moderate: "#e0a526", good: "#2e8b57" };
+    const map = L.map("map").setView([15.4, 78.6], 6);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    let segmentLayer = null;
+    let clickMarker = null;
+    const el = (id) => document.getElementById(id);
+
+    async function getJSON(url) {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`${url} returned ${response.status}`);
+      return response.json();
+    }
+
+    function text(value) {
+      return document.createTextNode(String(value));
+    }
+
+    function fillTable(tbody, rows) {
+      tbody.replaceChildren();
+      for (const row of rows) {
+        const tr = document.createElement("tr");
+        for (const cell of row) {
+          const td = document.createElement("td");
+          td.appendChild(text(cell));
+          tr.appendChild(td);
+        }
+        tbody.appendChild(tr);
+      }
+    }
+
+    async function loadSegments() {
+      const params = new URLSearchParams({ year: el("year").value, min_gci: el("mingci").value });
+      if (el("highway").value) params.set("highway", el("highway").value);
+      el("status").textContent = "Loading...";
+      try {
+        const data = await getJSON(`/api/segments?${params}`);
+        if (segmentLayer) segmentLayer.remove();
+        segmentLayer = L.geoJSON(data, {
+          style: (feature) => ({ color: COLORS[feature.properties.category], weight: 5, opacity: 0.9 }),
+          onEachFeature: (feature, layer) => {
+            const p = feature.properties;
+            const box = document.createElement("div");
+            const title = document.createElement("b");
+            title.textContent = p.segment_id;
+            box.append(title, document.createElement("br"),
+              text(`${p.highway}, km ${p.chainage_km}`), document.createElement("br"),
+              text(`Index ${el("year").value}: ${p.gci} (${p.category})`), document.createElement("br"),
+              text(`2020: ${p.gci_2020}, 2025: ${p.gci_2025}, change ${p.change}`));
+            layer.bindPopup(box);
+          }
+        }).addTo(map);
+        el("status").textContent = `${data.features.length} segments shown`;
+        if (data.features.length && !map._fittedOnce) {
+          map.fitBounds(segmentLayer.getBounds(), { padding: [30, 30] });
+          map._fittedOnce = true;
+        }
+      } catch (error) {
+        el("status").textContent = "Could not load segments. Is the API running?";
+        console.error(error);
+      }
+    }
+
+    async function loadSummary() {
+      const data = await getJSON(`/api/summary?year=${el("year").value}`);
+      fillTable(el("summary").tBodies[0],
+        data.highways.map((h) => [h.highway, h.length_km, h.mean_gci, h.percent_poor]));
+    }
+
+    async function loadHighways() {
+      for (const name of await getJSON("/api/highways")) {
+        const option = document.createElement("option");
+        option.value = name;
+        option.textContent = name;
+        el("highway").appendChild(option);
+      }
+    }
+
+    map.on("click", async (event) => {
+      const { lat, lng } = event.latlng;
+      if (clickMarker) clickMarker.remove();
+      clickMarker = L.circleMarker([lat, lng], { radius: 6, color: "#1d6fb8" }).addTo(map);
+      const data = await getJSON(`/api/nearby?lat=${lat}&lon=${lng}&radius_km=25&year=${el("year").value}`);
+      fillTable(el("nearby").tBodies[0], data.results.map((r) => [r.segment_id, r.gci, r.distance_km]));
+    });
+
+    el("mingci").addEventListener("input", () => { el("mingci-value").textContent = el("mingci").value; });
+    el("mingci").addEventListener("change", loadSegments);
+    el("year").addEventListener("change", () => { loadSegments(); loadSummary(); });
+    el("highway").addEventListener("change", loadSegments);
+
+    loadHighways().then(loadSegments);
+    loadSummary();
+  </script>
+</body>
+</html>

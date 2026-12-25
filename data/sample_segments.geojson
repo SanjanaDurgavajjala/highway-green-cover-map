@@ -1,0 +1,4998 @@
+{
+ "type": "FeatureCollection",
+ "name": "sample_segments",
+ "description": "SYNTHETIC demo data. Not real measurements.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.4867,
+      17.385
+     ],
+     [
+      78.46438,
+      17.34542
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-001",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 0.0,
+    "gci_2020": 26.1,
+    "gci_2025": 30.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.46438,
+      17.34542
+     ],
+     [
+      78.44207,
+      17.30583
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-002",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 5.0,
+    "gci_2020": 23.9,
+    "gci_2025": 17.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.44207,
+      17.30583
+     ],
+     [
+      78.41975,
+      17.26625
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-003",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 10.0,
+    "gci_2020": 29.0,
+    "gci_2025": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.41975,
+      17.26625
+     ],
+     [
+      78.39744,
+      17.22666
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-004",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 15.0,
+    "gci_2020": 29.7,
+    "gci_2025": 31.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.39744,
+      17.22666
+     ],
+     [
+      78.37512,
+      17.18708
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-005",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 20.0,
+    "gci_2020": 26.8,
+    "gci_2025": 24.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.37512,
+      17.18708
+     ],
+     [
+      78.35281,
+      17.14749
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-006",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 25.0,
+    "gci_2020": 21.4,
+    "gci_2025": 1.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.35281,
+      17.14749
+     ],
+     [
+      78.33049,
+      17.10791
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-007",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 30.0,
+    "gci_2020": 25.3,
+    "gci_2025": 23.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.33049,
+      17.10791
+     ],
+     [
+      78.30818,
+      17.06833
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-008",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 35.0,
+    "gci_2020": 28.5,
+    "gci_2025": 29.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.30818,
+      17.06833
+     ],
+     [
+      78.28586,
+      17.02874
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-009",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 40.0,
+    "gci_2020": 29.6,
+    "gci_2025": 35.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.28586,
+      17.02874
+     ],
+     [
+      78.26355,
+      16.98916
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-010",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 45.0,
+    "gci_2020": 22.8,
+    "gci_2025": 18.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.26355,
+      16.98916
+     ],
+     [
+      78.24123,
+      16.94957
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-011",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 50.0,
+    "gci_2020": 24.5,
+    "gci_2025": 25.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.24123,
+      16.94957
+     ],
+     [
+      78.21892,
+      16.90999
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-012",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 55.0,
+    "gci_2020": 24.3,
+    "gci_2025": 21.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.21892,
+      16.90999
+     ],
+     [
+      78.1966,
+      16.8704
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-013",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 60.0,
+    "gci_2020": 17.2,
+    "gci_2025": 3.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.1966,
+      16.8704
+     ],
+     [
+      78.17429,
+      16.83082
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-014",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 65.0,
+    "gci_2020": 28.1,
+    "gci_2025": 31.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.17429,
+      16.83082
+     ],
+     [
+      78.15197,
+      16.79123
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-015",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 70.0,
+    "gci_2020": 37.5,
+    "gci_2025": 40.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.15197,
+      16.79123
+     ],
+     [
+      78.13774,
+      16.74927
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-016",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 75.0,
+    "gci_2020": 37.0,
+    "gci_2025": 41.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.13774,
+      16.74927
+     ],
+     [
+      78.13286,
+      16.70455
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-017",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 80.0,
+    "gci_2020": 44.6,
+    "gci_2025": 55.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.13286,
+      16.70455
+     ],
+     [
+      78.12799,
+      16.65983
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-018",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 85.0,
+    "gci_2020": 48.2,
+    "gci_2025": 48.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.12799,
+      16.65983
+     ],
+     [
+      78.12311,
+      16.6151
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-019",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 90.0,
+    "gci_2020": 56.4,
+    "gci_2025": 61.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.12311,
+      16.6151
+     ],
+     [
+      78.11823,
+      16.57038
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-020",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 95.0,
+    "gci_2020": 51.6,
+    "gci_2025": 49.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.11823,
+      16.57038
+     ],
+     [
+      78.11336,
+      16.52566
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-021",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 100.0,
+    "gci_2020": 60.6,
+    "gci_2025": 56.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.11336,
+      16.52566
+     ],
+     [
+      78.10848,
+      16.48094
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-022",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 105.0,
+    "gci_2020": 59.1,
+    "gci_2025": 61.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.10848,
+      16.48094
+     ],
+     [
+      78.10361,
+      16.43622
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-023",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 110.0,
+    "gci_2020": 56.1,
+    "gci_2025": 66.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.10361,
+      16.43622
+     ],
+     [
+      78.09873,
+      16.39149
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-024",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 115.0,
+    "gci_2020": 48.6,
+    "gci_2025": 55.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.09873,
+      16.39149
+     ],
+     [
+      78.09385,
+      16.34677
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-025",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 120.0,
+    "gci_2020": 55.0,
+    "gci_2025": 54.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.09385,
+      16.34677
+     ],
+     [
+      78.08898,
+      16.30205
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-026",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 125.0,
+    "gci_2020": 50.1,
+    "gci_2025": 56.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.08898,
+      16.30205
+     ],
+     [
+      78.0841,
+      16.25733
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-027",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 130.0,
+    "gci_2020": 41.5,
+    "gci_2025": 38.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.0841,
+      16.25733
+     ],
+     [
+      78.07922,
+      16.21261
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-028",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 135.0,
+    "gci_2020": 55.9,
+    "gci_2025": 71.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.07922,
+      16.21261
+     ],
+     [
+      78.07435,
+      16.16789
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-029",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 140.0,
+    "gci_2020": 56.5,
+    "gci_2025": 58.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.07435,
+      16.16789
+     ],
+     [
+      78.06947,
+      16.12316
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-030",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 145.0,
+    "gci_2020": 51.8,
+    "gci_2025": 48.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.06947,
+      16.12316
+     ],
+     [
+      78.0646,
+      16.07844
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-031",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 150.0,
+    "gci_2020": 64.9,
+    "gci_2025": 67.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.0646,
+      16.07844
+     ],
+     [
+      78.05972,
+      16.03372
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-032",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 155.0,
+    "gci_2020": 48.7,
+    "gci_2025": 48.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.05972,
+      16.03372
+     ],
+     [
+      78.05484,
+      15.989
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-033",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 160.0,
+    "gci_2020": 69.6,
+    "gci_2025": 71.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.05484,
+      15.989
+     ],
+     [
+      78.04997,
+      15.94428
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-034",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 165.0,
+    "gci_2020": 56.0,
+    "gci_2025": 56.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.04997,
+      15.94428
+     ],
+     [
+      78.04509,
+      15.89955
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-035",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 170.0,
+    "gci_2020": 60.4,
+    "gci_2025": 64.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.04509,
+      15.89955
+     ],
+     [
+      78.04021,
+      15.85483
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-036",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 175.0,
+    "gci_2020": 61.2,
+    "gci_2025": 60.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.04021,
+      15.85483
+     ],
+     [
+      78.03083,
+      15.81112
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-037",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 180.0,
+    "gci_2020": 42.5,
+    "gci_2025": 44.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.03083,
+      15.81112
+     ],
+     [
+      78.01476,
+      15.76892
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-038",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 185.0,
+    "gci_2020": 42.6,
+    "gci_2025": 41.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.01476,
+      15.76892
+     ],
+     [
+      77.99868,
+      15.72671
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-039",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 190.0,
+    "gci_2020": 32.1,
+    "gci_2025": 32.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.99868,
+      15.72671
+     ],
+     [
+      77.98261,
+      15.6845
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-040",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 195.0,
+    "gci_2020": 21.5,
+    "gci_2025": 21.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.98261,
+      15.6845
+     ],
+     [
+      77.96653,
+      15.6423
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-041",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 200.0,
+    "gci_2020": 31.5,
+    "gci_2025": 13.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.96653,
+      15.6423
+     ],
+     [
+      77.95045,
+      15.60009
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-042",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 205.0,
+    "gci_2020": 32.7,
+    "gci_2025": 29.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.95045,
+      15.60009
+     ],
+     [
+      77.93438,
+      15.55788
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-043",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 210.0,
+    "gci_2020": 35.6,
+    "gci_2025": 40.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.93438,
+      15.55788
+     ],
+     [
+      77.9183,
+      15.51568
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-044",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 215.0,
+    "gci_2020": 32.1,
+    "gci_2025": 18.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.9183,
+      15.51568
+     ],
+     [
+      77.90222,
+      15.47347
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-045",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 220.0,
+    "gci_2020": 29.1,
+    "gci_2025": 28.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.90222,
+      15.47347
+     ],
+     [
+      77.88615,
+      15.43126
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-046",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 225.0,
+    "gci_2020": 26.7,
+    "gci_2025": 27.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.88615,
+      15.43126
+     ],
+     [
+      77.87007,
+      15.38906
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-047",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 230.0,
+    "gci_2020": 28.2,
+    "gci_2025": 31.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.87007,
+      15.38906
+     ],
+     [
+      77.854,
+      15.34685
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-048",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 235.0,
+    "gci_2020": 30.7,
+    "gci_2025": 29.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.854,
+      15.34685
+     ],
+     [
+      77.83792,
+      15.30464
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-049",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 240.0,
+    "gci_2020": 37.1,
+    "gci_2025": 38.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.83792,
+      15.30464
+     ],
+     [
+      77.82184,
+      15.26244
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-050",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 245.0,
+    "gci_2020": 25.1,
+    "gci_2025": 26.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.82184,
+      15.26244
+     ],
+     [
+      77.80577,
+      15.22023
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-051",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 250.0,
+    "gci_2020": 21.2,
+    "gci_2025": 27.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.80577,
+      15.22023
+     ],
+     [
+      77.78969,
+      15.17802
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-052",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 255.0,
+    "gci_2020": 22.2,
+    "gci_2025": 25.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.78969,
+      15.17802
+     ],
+     [
+      77.77362,
+      15.13582
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-053",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 260.0,
+    "gci_2020": 21.1,
+    "gci_2025": 31.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.77362,
+      15.13582
+     ],
+     [
+      77.75754,
+      15.09361
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-054",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 265.0,
+    "gci_2020": 22.0,
+    "gci_2025": 24.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.75754,
+      15.09361
+     ],
+     [
+      77.74146,
+      15.0514
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-055",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 270.0,
+    "gci_2020": 19.8,
+    "gci_2025": 23.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.74146,
+      15.0514
+     ],
+     [
+      77.72539,
+      15.0092
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-056",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 275.0,
+    "gci_2020": 16.4,
+    "gci_2025": 16.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.72539,
+      15.0092
+     ],
+     [
+      77.70931,
+      14.96699
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-057",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 280.0,
+    "gci_2020": 26.6,
+    "gci_2025": 25.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.70931,
+      14.96699
+     ],
+     [
+      77.69324,
+      14.92478
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-058",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 285.0,
+    "gci_2020": 25.9,
+    "gci_2025": 29.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.69324,
+      14.92478
+     ],
+     [
+      77.67716,
+      14.88258
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-059",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 290.0,
+    "gci_2020": 35.5,
+    "gci_2025": 31.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.67716,
+      14.88258
+     ],
+     [
+      77.66108,
+      14.84037
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-060",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 295.0,
+    "gci_2020": 46.4,
+    "gci_2025": 50.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.66108,
+      14.84037
+     ],
+     [
+      77.64501,
+      14.79816
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-061",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 300.0,
+    "gci_2020": 49.9,
+    "gci_2025": 49.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.64501,
+      14.79816
+     ],
+     [
+      77.62893,
+      14.75596
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-062",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 305.0,
+    "gci_2020": 46.4,
+    "gci_2025": 49.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.62893,
+      14.75596
+     ],
+     [
+      77.61286,
+      14.71375
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-063",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 310.0,
+    "gci_2020": 53.7,
+    "gci_2025": 64.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.61286,
+      14.71375
+     ],
+     [
+      77.59997,
+      14.67099
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-064",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 315.0,
+    "gci_2020": 58.6,
+    "gci_2025": 36.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59997,
+      14.67099
+     ],
+     [
+      77.59983,
+      14.62602
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-065",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 320.0,
+    "gci_2020": 60.8,
+    "gci_2025": 53.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59983,
+      14.62602
+     ],
+     [
+      77.59969,
+      14.58106
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-066",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 325.0,
+    "gci_2020": 54.5,
+    "gci_2025": 54.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59969,
+      14.58106
+     ],
+     [
+      77.59955,
+      14.53609
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-067",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 330.0,
+    "gci_2020": 52.2,
+    "gci_2025": 43.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59955,
+      14.53609
+     ],
+     [
+      77.5994,
+      14.49113
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-068",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 335.0,
+    "gci_2020": 53.7,
+    "gci_2025": 54.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.5994,
+      14.49113
+     ],
+     [
+      77.59926,
+      14.44616
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-069",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 340.0,
+    "gci_2020": 44.3,
+    "gci_2025": 47.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59926,
+      14.44616
+     ],
+     [
+      77.59912,
+      14.4012
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-070",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 345.0,
+    "gci_2020": 56.3,
+    "gci_2025": 57.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59912,
+      14.4012
+     ],
+     [
+      77.59898,
+      14.35623
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-071",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 350.0,
+    "gci_2020": 54.1,
+    "gci_2025": 58.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59898,
+      14.35623
+     ],
+     [
+      77.59883,
+      14.31126
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-072",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 355.0,
+    "gci_2020": 48.8,
+    "gci_2025": 48.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59883,
+      14.31126
+     ],
+     [
+      77.59869,
+      14.2663
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-073",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 360.0,
+    "gci_2020": 63.6,
+    "gci_2025": 66.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59869,
+      14.2663
+     ],
+     [
+      77.59855,
+      14.22133
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-074",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 365.0,
+    "gci_2020": 61.9,
+    "gci_2025": 61.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59855,
+      14.22133
+     ],
+     [
+      77.59841,
+      14.17637
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-075",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 370.0,
+    "gci_2020": 65.0,
+    "gci_2025": 67.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59841,
+      14.17637
+     ],
+     [
+      77.59827,
+      14.1314
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-076",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 375.0,
+    "gci_2020": 61.2,
+    "gci_2025": 60.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59827,
+      14.1314
+     ],
+     [
+      77.59812,
+      14.08643
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-077",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 380.0,
+    "gci_2020": 64.7,
+    "gci_2025": 64.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59812,
+      14.08643
+     ],
+     [
+      77.59798,
+      14.04147
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-078",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 385.0,
+    "gci_2020": 55.2,
+    "gci_2025": 53.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59798,
+      14.04147
+     ],
+     [
+      77.59784,
+      13.9965
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-079",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 390.0,
+    "gci_2020": 43.1,
+    "gci_2025": 43.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59784,
+      13.9965
+     ],
+     [
+      77.5977,
+      13.95154
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-080",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 395.0,
+    "gci_2020": 48.5,
+    "gci_2025": 47.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.5977,
+      13.95154
+     ],
+     [
+      77.59756,
+      13.90657
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-081",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 400.0,
+    "gci_2020": 41.4,
+    "gci_2025": 39.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59756,
+      13.90657
+     ],
+     [
+      77.59741,
+      13.86161
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-082",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 405.0,
+    "gci_2020": 37.8,
+    "gci_2025": 37.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59741,
+      13.86161
+     ],
+     [
+      77.59727,
+      13.81664
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-083",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 410.0,
+    "gci_2020": 49.6,
+    "gci_2025": 38.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59727,
+      13.81664
+     ],
+     [
+      77.59713,
+      13.77167
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-084",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 415.0,
+    "gci_2020": 28.4,
+    "gci_2025": 39.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59713,
+      13.77167
+     ],
+     [
+      77.59699,
+      13.72671
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-085",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 420.0,
+    "gci_2020": 31.1,
+    "gci_2025": 30.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59699,
+      13.72671
+     ],
+     [
+      77.59684,
+      13.68174
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-086",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 425.0,
+    "gci_2020": 31.1,
+    "gci_2025": 27.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59684,
+      13.68174
+     ],
+     [
+      77.5967,
+      13.63678
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-087",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 430.0,
+    "gci_2020": 35.2,
+    "gci_2025": 18.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.5967,
+      13.63678
+     ],
+     [
+      77.59656,
+      13.59181
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-088",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 435.0,
+    "gci_2020": 27.1,
+    "gci_2025": 34.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59656,
+      13.59181
+     ],
+     [
+      77.59642,
+      13.54685
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-089",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 440.0,
+    "gci_2020": 32.5,
+    "gci_2025": 35.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59642,
+      13.54685
+     ],
+     [
+      77.59628,
+      13.50188
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-090",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 445.0,
+    "gci_2020": 28.1,
+    "gci_2025": 28.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59628,
+      13.50188
+     ],
+     [
+      77.59613,
+      13.45691
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-091",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 450.0,
+    "gci_2020": 31.2,
+    "gci_2025": 30.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59613,
+      13.45691
+     ],
+     [
+      77.59599,
+      13.41195
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-092",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 455.0,
+    "gci_2020": 30.3,
+    "gci_2025": 36.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59599,
+      13.41195
+     ],
+     [
+      77.59585,
+      13.36698
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-093",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 460.0,
+    "gci_2020": 29.8,
+    "gci_2025": 29.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59585,
+      13.36698
+     ],
+     [
+      77.59571,
+      13.32202
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-094",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 465.0,
+    "gci_2020": 25.6,
+    "gci_2025": 27.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59571,
+      13.32202
+     ],
+     [
+      77.59557,
+      13.27705
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-095",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 470.0,
+    "gci_2020": 20.0,
+    "gci_2025": 19.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59557,
+      13.27705
+     ],
+     [
+      77.59542,
+      13.23208
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-096",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 475.0,
+    "gci_2020": 14.8,
+    "gci_2025": 4.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59542,
+      13.23208
+     ],
+     [
+      77.59528,
+      13.18712
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-097",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 480.0,
+    "gci_2020": 26.1,
+    "gci_2025": 21.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59528,
+      13.18712
+     ],
+     [
+      77.59514,
+      13.14215
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-098",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 485.0,
+    "gci_2020": 21.2,
+    "gci_2025": 18.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59514,
+      13.14215
+     ],
+     [
+      77.595,
+      13.09719
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-099",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 490.0,
+    "gci_2020": 22.3,
+    "gci_2025": 26.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.595,
+      13.09719
+     ],
+     [
+      77.59485,
+      13.05222
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-100",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 495.0,
+    "gci_2020": 25.4,
+    "gci_2025": 19.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59485,
+      13.05222
+     ],
+     [
+      77.59471,
+      13.00726
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-101",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 500.0,
+    "gci_2020": 28.2,
+    "gci_2025": 32.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.59471,
+      13.00726
+     ],
+     [
+      77.5946,
+      12.9716
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C1-102",
+    "highway": "NH44 (Hyderabad - Bengaluru)",
+    "chainage_km": 505.0,
+    "gci_2020": 34.8,
+    "gci_2025": 28.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.4867,
+      17.385
+     ],
+     [
+      78.53263,
+      17.37507
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-001",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 0.0,
+    "gci_2020": 39.8,
+    "gci_2025": 37.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.53263,
+      17.37507
+     ],
+     [
+      78.57855,
+      17.36514
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-002",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 5.0,
+    "gci_2020": 36.2,
+    "gci_2025": 12.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.57855,
+      17.36514
+     ],
+     [
+      78.62448,
+      17.35522
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-003",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 10.0,
+    "gci_2020": 27.9,
+    "gci_2025": 37.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.62448,
+      17.35522
+     ],
+     [
+      78.6704,
+      17.34529
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-004",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 15.0,
+    "gci_2020": 40.1,
+    "gci_2025": 36.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.6704,
+      17.34529
+     ],
+     [
+      78.71633,
+      17.33536
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-005",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 20.0,
+    "gci_2020": 34.1,
+    "gci_2025": 33.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.71633,
+      17.33536
+     ],
+     [
+      78.76225,
+      17.32543
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-006",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 25.0,
+    "gci_2020": 34.0,
+    "gci_2025": 33.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.76225,
+      17.32543
+     ],
+     [
+      78.80818,
+      17.3155
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-007",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 30.0,
+    "gci_2020": 25.0,
+    "gci_2025": 27.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.80818,
+      17.3155
+     ],
+     [
+      78.8541,
+      17.30557
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-008",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 35.0,
+    "gci_2020": 26.3,
+    "gci_2025": 28.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.8541,
+      17.30557
+     ],
+     [
+      78.90003,
+      17.29565
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-009",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 40.0,
+    "gci_2020": 18.7,
+    "gci_2025": 27.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.90003,
+      17.29565
+     ],
+     [
+      78.94595,
+      17.28572
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-010",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 45.0,
+    "gci_2020": 20.2,
+    "gci_2025": 27.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.94595,
+      17.28572
+     ],
+     [
+      78.99188,
+      17.27579
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-011",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 50.0,
+    "gci_2020": 27.1,
+    "gci_2025": 28.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.99188,
+      17.27579
+     ],
+     [
+      79.0378,
+      17.26586
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-012",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 55.0,
+    "gci_2020": 32.0,
+    "gci_2025": 40.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.0378,
+      17.26586
+     ],
+     [
+      79.08373,
+      17.25593
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-013",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 60.0,
+    "gci_2020": 28.7,
+    "gci_2025": 29.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.08373,
+      17.25593
+     ],
+     [
+      79.12965,
+      17.24601
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-014",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 65.0,
+    "gci_2020": 21.9,
+    "gci_2025": 26.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.12965,
+      17.24601
+     ],
+     [
+      79.17558,
+      17.23608
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-015",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 70.0,
+    "gci_2020": 30.1,
+    "gci_2025": 28.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.17558,
+      17.23608
+     ],
+     [
+      79.2215,
+      17.22615
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-016",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 75.0,
+    "gci_2020": 37.3,
+    "gci_2025": 37.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.2215,
+      17.22615
+     ],
+     [
+      79.26743,
+      17.21622
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-017",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 80.0,
+    "gci_2020": 57.7,
+    "gci_2025": 59.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.26743,
+      17.21622
+     ],
+     [
+      79.31335,
+      17.20629
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-018",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 85.0,
+    "gci_2020": 49.5,
+    "gci_2025": 44.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.31335,
+      17.20629
+     ],
+     [
+      79.35928,
+      17.19636
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-019",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 90.0,
+    "gci_2020": 53.2,
+    "gci_2025": 55.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.35928,
+      17.19636
+     ],
+     [
+      79.4052,
+      17.18644
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-020",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 95.0,
+    "gci_2020": 54.2,
+    "gci_2025": 58.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.4052,
+      17.18644
+     ],
+     [
+      79.45113,
+      17.17651
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-021",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 100.0,
+    "gci_2020": 55.8,
+    "gci_2025": 54.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.45113,
+      17.17651
+     ],
+     [
+      79.49705,
+      17.16658
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-022",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 105.0,
+    "gci_2020": 51.6,
+    "gci_2025": 55.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.49705,
+      17.16658
+     ],
+     [
+      79.54298,
+      17.15665
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-023",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 110.0,
+    "gci_2020": 58.0,
+    "gci_2025": 62.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.54298,
+      17.15665
+     ],
+     [
+      79.5889,
+      17.14672
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-024",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 115.0,
+    "gci_2020": 48.1,
+    "gci_2025": 41.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.5889,
+      17.14672
+     ],
+     [
+      79.63275,
+      17.13214
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-025",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 120.0,
+    "gci_2020": 49.9,
+    "gci_2025": 43.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.63275,
+      17.13214
+     ],
+     [
+      79.67224,
+      17.10779
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-026",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 125.0,
+    "gci_2020": 45.9,
+    "gci_2025": 49.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.67224,
+      17.10779
+     ],
+     [
+      79.71174,
+      17.08344
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-027",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 130.0,
+    "gci_2020": 47.7,
+    "gci_2025": 50.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.71174,
+      17.08344
+     ],
+     [
+      79.75123,
+      17.05909
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-028",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 135.0,
+    "gci_2020": 44.5,
+    "gci_2025": 47.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.75123,
+      17.05909
+     ],
+     [
+      79.79072,
+      17.03474
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-029",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 140.0,
+    "gci_2020": 59.0,
+    "gci_2025": 62.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.79072,
+      17.03474
+     ],
+     [
+      79.83022,
+      17.01039
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-030",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 145.0,
+    "gci_2020": 58.1,
+    "gci_2025": 56.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.83022,
+      17.01039
+     ],
+     [
+      79.86971,
+      16.98604
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-031",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 150.0,
+    "gci_2020": 63.8,
+    "gci_2025": 59.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.86971,
+      16.98604
+     ],
+     [
+      79.9092,
+      16.96169
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-032",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 155.0,
+    "gci_2020": 65.8,
+    "gci_2025": 68.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.9092,
+      16.96169
+     ],
+     [
+      79.9487,
+      16.93735
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-033",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 160.0,
+    "gci_2020": 56.0,
+    "gci_2025": 44.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.9487,
+      16.93735
+     ],
+     [
+      79.98819,
+      16.913
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-034",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 165.0,
+    "gci_2020": 61.7,
+    "gci_2025": 61.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.98819,
+      16.913
+     ],
+     [
+      80.02768,
+      16.88865
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-035",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 170.0,
+    "gci_2020": 56.9,
+    "gci_2025": 58.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.02768,
+      16.88865
+     ],
+     [
+      80.06718,
+      16.8643
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-036",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 175.0,
+    "gci_2020": 64.2,
+    "gci_2025": 65.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.06718,
+      16.8643
+     ],
+     [
+      80.10667,
+      16.83995
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-037",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 180.0,
+    "gci_2020": 54.4,
+    "gci_2025": 58.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.10667,
+      16.83995
+     ],
+     [
+      80.14616,
+      16.8156
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-038",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 185.0,
+    "gci_2020": 50.2,
+    "gci_2025": 38.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.14616,
+      16.8156
+     ],
+     [
+      80.18566,
+      16.79125
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-039",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 190.0,
+    "gci_2020": 42.2,
+    "gci_2025": 40.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.18566,
+      16.79125
+     ],
+     [
+      80.22515,
+      16.7669
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-040",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 195.0,
+    "gci_2020": 27.3,
+    "gci_2025": 18.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.22515,
+      16.7669
+     ],
+     [
+      80.26465,
+      16.74255
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-041",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 200.0,
+    "gci_2020": 41.8,
+    "gci_2025": 40.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.26465,
+      16.74255
+     ],
+     [
+      80.30414,
+      16.7182
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-042",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 205.0,
+    "gci_2020": 29.3,
+    "gci_2025": 26.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.30414,
+      16.7182
+     ],
+     [
+      80.34363,
+      16.69385
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-043",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 210.0,
+    "gci_2020": 20.2,
+    "gci_2025": 19.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.34363,
+      16.69385
+     ],
+     [
+      80.38313,
+      16.66951
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-044",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 215.0,
+    "gci_2020": 27.6,
+    "gci_2025": 29.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.38313,
+      16.66951
+     ],
+     [
+      80.42262,
+      16.64516
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-045",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 220.0,
+    "gci_2020": 27.4,
+    "gci_2025": 23.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.42262,
+      16.64516
+     ],
+     [
+      80.46211,
+      16.62081
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-046",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 225.0,
+    "gci_2020": 31.4,
+    "gci_2025": 17.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.46211,
+      16.62081
+     ],
+     [
+      80.50161,
+      16.59646
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-047",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 230.0,
+    "gci_2020": 34.2,
+    "gci_2025": 39.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.50161,
+      16.59646
+     ],
+     [
+      80.5411,
+      16.57211
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-048",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 235.0,
+    "gci_2020": 36.7,
+    "gci_2025": 40.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.5411,
+      16.57211
+     ],
+     [
+      80.58059,
+      16.54776
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-049",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 240.0,
+    "gci_2020": 32.3,
+    "gci_2025": 32.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.58059,
+      16.54776
+     ],
+     [
+      80.62009,
+      16.52341
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-050",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 245.0,
+    "gci_2020": 25.2,
+    "gci_2025": 25.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.62009,
+      16.52341
+     ],
+     [
+      80.648,
+      16.5062
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C2-051",
+    "highway": "NH65 (Hyderabad - Vijayawada)",
+    "chainage_km": 250.0,
+    "gci_2020": 17.6,
+    "gci_2025": 23.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.5946,
+      12.9716
+     ],
+     [
+      77.63172,
+      12.94493
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-001",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 0.0,
+    "gci_2020": 40.7,
+    "gci_2025": 24.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.63172,
+      12.94493
+     ],
+     [
+      77.66883,
+      12.91825
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-002",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 5.0,
+    "gci_2020": 43.1,
+    "gci_2025": 36.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.66883,
+      12.91825
+     ],
+     [
+      77.70595,
+      12.89158
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-003",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 10.0,
+    "gci_2020": 38.0,
+    "gci_2025": 42.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.70595,
+      12.89158
+     ],
+     [
+      77.74306,
+      12.86491
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-004",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 15.0,
+    "gci_2020": 44.1,
+    "gci_2025": 43.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.74306,
+      12.86491
+     ],
+     [
+      77.78018,
+      12.83823
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-005",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 20.0,
+    "gci_2020": 46.4,
+    "gci_2025": 48.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.78018,
+      12.83823
+     ],
+     [
+      77.81729,
+      12.81156
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-006",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 25.0,
+    "gci_2020": 44.8,
+    "gci_2025": 42.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.81729,
+      12.81156
+     ],
+     [
+      77.85441,
+      12.78488
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-007",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 30.0,
+    "gci_2020": 43.0,
+    "gci_2025": 44.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.85441,
+      12.78488
+     ],
+     [
+      77.89152,
+      12.75821
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-008",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 35.0,
+    "gci_2020": 48.6,
+    "gci_2025": 50.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.89152,
+      12.75821
+     ],
+     [
+      77.92864,
+      12.73154
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-009",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 40.0,
+    "gci_2020": 49.0,
+    "gci_2025": 51.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.92864,
+      12.73154
+     ],
+     [
+      77.96575,
+      12.70486
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-010",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 45.0,
+    "gci_2020": 39.4,
+    "gci_2025": 41.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.96575,
+      12.70486
+     ],
+     [
+      78.00287,
+      12.67819
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-011",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 50.0,
+    "gci_2020": 42.3,
+    "gci_2025": 47.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.00287,
+      12.67819
+     ],
+     [
+      78.03998,
+      12.65152
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-012",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 55.0,
+    "gci_2020": 37.1,
+    "gci_2025": 43.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.03998,
+      12.65152
+     ],
+     [
+      78.0771,
+      12.62484
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-013",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 60.0,
+    "gci_2020": 46.5,
+    "gci_2025": 34.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.0771,
+      12.62484
+     ],
+     [
+      78.11422,
+      12.59817
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-014",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 65.0,
+    "gci_2020": 56.0,
+    "gci_2025": 57.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.11422,
+      12.59817
+     ],
+     [
+      78.15133,
+      12.57149
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-015",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 70.0,
+    "gci_2020": 58.6,
+    "gci_2025": 54.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.15133,
+      12.57149
+     ],
+     [
+      78.18845,
+      12.54482
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-016",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 75.0,
+    "gci_2020": 66.3,
+    "gci_2025": 55.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.18845,
+      12.54482
+     ],
+     [
+      78.2272,
+      12.53229
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-017",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 80.0,
+    "gci_2020": 73.9,
+    "gci_2025": 79.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.2272,
+      12.53229
+     ],
+     [
+      78.26947,
+      12.55022
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-018",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 85.0,
+    "gci_2020": 74.7,
+    "gci_2025": 82.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.26947,
+      12.55022
+     ],
+     [
+      78.31174,
+      12.56816
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-019",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 90.0,
+    "gci_2020": 79.5,
+    "gci_2025": 85.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.31174,
+      12.56816
+     ],
+     [
+      78.35401,
+      12.5861
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-020",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 95.0,
+    "gci_2020": 84.4,
+    "gci_2025": 90.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.35401,
+      12.5861
+     ],
+     [
+      78.39628,
+      12.60404
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-021",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 100.0,
+    "gci_2020": 77.9,
+    "gci_2025": 80.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.39628,
+      12.60404
+     ],
+     [
+      78.43855,
+      12.62198
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-022",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 105.0,
+    "gci_2020": 69.8,
+    "gci_2025": 62.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.43855,
+      12.62198
+     ],
+     [
+      78.48082,
+      12.63992
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-023",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 110.0,
+    "gci_2020": 72.5,
+    "gci_2025": 72.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.48082,
+      12.63992
+     ],
+     [
+      78.52309,
+      12.65786
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-024",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 115.0,
+    "gci_2020": 68.8,
+    "gci_2025": 69.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.52309,
+      12.65786
+     ],
+     [
+      78.56536,
+      12.6758
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-025",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 120.0,
+    "gci_2020": 72.3,
+    "gci_2025": 69.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.56536,
+      12.6758
+     ],
+     [
+      78.60763,
+      12.69374
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-026",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 125.0,
+    "gci_2020": 75.8,
+    "gci_2025": 76.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.60763,
+      12.69374
+     ],
+     [
+      78.6499,
+      12.71168
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-027",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 130.0,
+    "gci_2020": 62.7,
+    "gci_2025": 65.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.6499,
+      12.71168
+     ],
+     [
+      78.69217,
+      12.72962
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-028",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 135.0,
+    "gci_2020": 62.7,
+    "gci_2025": 70.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.69217,
+      12.72962
+     ],
+     [
+      78.73444,
+      12.74756
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-029",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 140.0,
+    "gci_2020": 79.8,
+    "gci_2025": 87.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.73444,
+      12.74756
+     ],
+     [
+      78.77671,
+      12.7655
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-030",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 145.0,
+    "gci_2020": 75.4,
+    "gci_2025": 71.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.77671,
+      12.7655
+     ],
+     [
+      78.81898,
+      12.78344
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-031",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 150.0,
+    "gci_2020": 72.0,
+    "gci_2025": 63.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.81898,
+      12.78344
+     ],
+     [
+      78.86125,
+      12.80138
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-032",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 155.0,
+    "gci_2020": 76.2,
+    "gci_2025": 73.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.86125,
+      12.80138
+     ],
+     [
+      78.90352,
+      12.81932
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-033",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 160.0,
+    "gci_2020": 65.9,
+    "gci_2025": 69.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.90352,
+      12.81932
+     ],
+     [
+      78.94579,
+      12.83726
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-034",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 165.0,
+    "gci_2020": 76.6,
+    "gci_2025": 72.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.94579,
+      12.83726
+     ],
+     [
+      78.98806,
+      12.8552
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-035",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 170.0,
+    "gci_2020": 69.8,
+    "gci_2025": 69.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      78.98806,
+      12.8552
+     ],
+     [
+      79.03033,
+      12.87314
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-036",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 175.0,
+    "gci_2020": 58.1,
+    "gci_2025": 38.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.03033,
+      12.87314
+     ],
+     [
+      79.0726,
+      12.89108
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-037",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 180.0,
+    "gci_2020": 57.4,
+    "gci_2025": 61.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.0726,
+      12.89108
+     ],
+     [
+      79.11487,
+      12.90902
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-038",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 185.0,
+    "gci_2020": 44.5,
+    "gci_2025": 53.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.11487,
+      12.90902
+     ],
+     [
+      79.1591,
+      12.92038
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-039",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 190.0,
+    "gci_2020": 44.6,
+    "gci_2025": 46.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.1591,
+      12.92038
+     ],
+     [
+      79.20474,
+      12.92705
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-040",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 195.0,
+    "gci_2020": 47.5,
+    "gci_2025": 52.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.20474,
+      12.92705
+     ],
+     [
+      79.25038,
+      12.93371
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-041",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 200.0,
+    "gci_2020": 38.5,
+    "gci_2025": 33.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.25038,
+      12.93371
+     ],
+     [
+      79.29602,
+      12.94038
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-042",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 205.0,
+    "gci_2020": 28.5,
+    "gci_2025": 30.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.29602,
+      12.94038
+     ],
+     [
+      79.34166,
+      12.94704
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-043",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 210.0,
+    "gci_2020": 39.5,
+    "gci_2025": 47.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.34166,
+      12.94704
+     ],
+     [
+      79.3873,
+      12.95371
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-044",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 215.0,
+    "gci_2020": 35.0,
+    "gci_2025": 34.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.3873,
+      12.95371
+     ],
+     [
+      79.43294,
+      12.96037
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-045",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 220.0,
+    "gci_2020": 35.0,
+    "gci_2025": 39.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.43294,
+      12.96037
+     ],
+     [
+      79.47858,
+      12.96703
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-046",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 225.0,
+    "gci_2020": 43.6,
+    "gci_2025": 42.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.47858,
+      12.96703
+     ],
+     [
+      79.52422,
+      12.9737
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-047",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 230.0,
+    "gci_2020": 48.8,
+    "gci_2025": 52.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.52422,
+      12.9737
+     ],
+     [
+      79.56986,
+      12.98036
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-048",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 235.0,
+    "gci_2020": 38.9,
+    "gci_2025": 38.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.56986,
+      12.98036
+     ],
+     [
+      79.61549,
+      12.98703
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-049",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 240.0,
+    "gci_2020": 48.0,
+    "gci_2025": 54.0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.61549,
+      12.98703
+     ],
+     [
+      79.66113,
+      12.99369
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-050",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 245.0,
+    "gci_2020": 51.5,
+    "gci_2025": 52.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.66113,
+      12.99369
+     ],
+     [
+      79.70677,
+      13.00036
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-051",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 250.0,
+    "gci_2020": 46.1,
+    "gci_2025": 49.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.70677,
+      13.00036
+     ],
+     [
+      79.75241,
+      13.00702
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-052",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 255.0,
+    "gci_2020": 41.8,
+    "gci_2025": 43.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.75241,
+      13.00702
+     ],
+     [
+      79.79805,
+      13.01368
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-053",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 260.0,
+    "gci_2020": 37.9,
+    "gci_2025": 50.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.79805,
+      13.01368
+     ],
+     [
+      79.84369,
+      13.02035
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-054",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 265.0,
+    "gci_2020": 38.8,
+    "gci_2025": 38.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.84369,
+      13.02035
+     ],
+     [
+      79.88933,
+      13.02701
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-055",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 270.0,
+    "gci_2020": 30.7,
+    "gci_2025": 32.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.88933,
+      13.02701
+     ],
+     [
+      79.93497,
+      13.03368
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-056",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 275.0,
+    "gci_2020": 38.3,
+    "gci_2025": 40.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.93497,
+      13.03368
+     ],
+     [
+      79.98061,
+      13.04034
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-057",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 280.0,
+    "gci_2020": 59.3,
+    "gci_2025": 63.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      79.98061,
+      13.04034
+     ],
+     [
+      80.02625,
+      13.047
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-058",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 285.0,
+    "gci_2020": 55.6,
+    "gci_2025": 37.2
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.02625,
+      13.047
+     ],
+     [
+      80.07189,
+      13.05367
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-059",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 290.0,
+    "gci_2020": 62.1,
+    "gci_2025": 64.4
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.07189,
+      13.05367
+     ],
+     [
+      80.11753,
+      13.06033
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-060",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 295.0,
+    "gci_2020": 59.9,
+    "gci_2025": 73.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.11753,
+      13.06033
+     ],
+     [
+      80.16316,
+      13.067
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-061",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 300.0,
+    "gci_2020": 70.9,
+    "gci_2025": 66.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.16316,
+      13.067
+     ],
+     [
+      80.2088,
+      13.07366
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-062",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 305.0,
+    "gci_2020": 74.8,
+    "gci_2025": 81.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.2088,
+      13.07366
+     ],
+     [
+      80.25444,
+      13.08033
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-063",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 310.0,
+    "gci_2020": 66.6,
+    "gci_2025": 70.9
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.25444,
+      13.08033
+     ],
+     [
+      80.2707,
+      13.0827
+     ]
+    ]
+   },
+   "properties": {
+    "segment_id": "C3-064",
+    "highway": "NH48 (Bengaluru - Chennai)",
+    "chainage_km": 315.0,
+    "gci_2020": 73.9,
+    "gci_2025": 80.6
+   }
+  }
+ ]
+}
